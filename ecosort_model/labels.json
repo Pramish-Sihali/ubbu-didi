@@ -1,0 +1,16 @@
+{
+  "classes": [
+    "organic",
+    "paper",
+    "cardboard",
+    "plastic",
+    "glass",
+    "metal"
+  ],
+  "biodegradable": [
+    "organic",
+    "paper",
+    "cardboard"
+  ],
+  "img_size": 224
+}
